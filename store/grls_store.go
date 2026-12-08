@@ -57,6 +57,7 @@ type Movie struct {
 }
 
 type AttrDesc struct {
+	Abbrev  string `db:"abbrev"`
 	L2_desc string `db:"l2_desc"`
 }
 

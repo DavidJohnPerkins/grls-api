@@ -348,7 +348,12 @@ func (s *Server) handleAttrDescList(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	render.RenderList(w, r, NewAttrDescListResponse(desc))
+	grouped := make(map[string][]attrDescResponse)
+	for _, d := range desc {
+		grouped[d.Abbrev] = append(grouped[d.Abbrev], attrDescResponse{L2_desc: d.L2_desc})
+	}
+
+	render.JSON(w, r, grouped)
 }
 
 func (s *Server) handleFlagList(w http.ResponseWriter, r *http.Request) {
