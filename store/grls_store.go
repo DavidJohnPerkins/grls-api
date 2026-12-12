@@ -37,6 +37,24 @@ type ModelExtended struct {
 	PF_url           string `db:"PF_url"`
 	PR_url           string `db:"PR_url"`
 	AR_url           string `db:"AR_url"`
+	ASHP             string `db:"ASHP"`
+	ASIZ             string `db:"ASIZ"`
+	ATTR             string `db:"ATTR"`
+	BILD             string `db:"BILD"`
+	BRDR             string `db:"BRDR"`
+	BRSH             string `db:"BRSH"`
+	BSIZ             string `db:"BSIZ"`
+	CMPX             string `db:"CMPX"`
+	ETHN             string `db:"ETHN"`
+	EYES             string `db:"EYES"`
+	HAIR             string `db:"HAIR"`
+	MONS             string `db:"MONS"`
+	NPCL             string `db:"NPCL"`
+	NPPF             string `db:"NPPF"`
+	NPSH             string `db:"NPSH"`
+	NPSZ             string `db:"NPSZ"`
+	PUAT             string `db:"PUAT"`
+	YTHF             string `db:"YTHF"`
 }
 
 type ModelAssociate struct {

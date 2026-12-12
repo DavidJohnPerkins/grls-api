@@ -47,6 +47,24 @@ type modelExtendedReponse struct {
 	PF_url           string `json:"PF_url"`
 	PR_url           string `json:"PR_url"`
 	AR_url           string `json:"AR_url"`
+	ASHP             string `json:"ASHP"`
+	ASIZ             string `json:"ASIZ"`
+	ATTR             string `json:"ATTR"`
+	BILD             string `json:"BILD"`
+	BRDR             string `json:"BRDR"`
+	BRSH             string `json:"BRSH"`
+	BSIZ             string `json:"BSIZ"`
+	CMPX             string `json:"CMPX"`
+	ETHN             string `json:"ETHN"`
+	EYES             string `json:"EYES"`
+	HAIR             string `json:"HAIR"`
+	MONS             string `json:"MONS"`
+	NPCL             string `json:"NPCL"`
+	NPPF             string `json:"NPPF"`
+	NPSH             string `json:"NPSH"`
+	NPSZ             string `json:"NPSZ"`
+	PUAT             string `json:"PUAT"`
+	YTHF             string `json:"YTHF"`
 }
 
 type modelAssociateReponse struct {
@@ -115,6 +133,24 @@ func NewModelExtendedResponse(m store.ModelExtended) modelExtendedReponse {
 		PF_url:           m.PF_url,
 		PR_url:           m.PR_url,
 		AR_url:           m.AR_url,
+		ASHP:             m.ASHP,
+		ASIZ:             m.ASIZ,
+		ATTR:             m.ATTR,
+		BILD:             m.BILD,
+		BRDR:             m.BRDR,
+		BRSH:             m.BRSH,
+		BSIZ:             m.BSIZ,
+		CMPX:             m.CMPX,
+		ETHN:             m.ETHN,
+		EYES:             m.EYES,
+		HAIR:             m.HAIR,
+		MONS:             m.MONS,
+		NPCL:             m.NPCL,
+		NPPF:             m.NPPF,
+		NPSH:             m.NPSH,
+		NPSZ:             m.NPSZ,
+		PUAT:             m.PUAT,
+		YTHF:             m.YTHF,
 	}
 }
 
